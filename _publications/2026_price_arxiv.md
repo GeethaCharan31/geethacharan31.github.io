@@ -11,5 +11,5 @@ venue: 'under review'
 slidesurl: 'https://arxiv.org/abs/2612.05503'
 paperurl: #'https://academicpages.github.io/files/paper1.pdf'
 bibtexurl: #'https://academicpages.github.io/files/bibtex1.bib'
-citation: '<b>Geetha Charan</b> et al. <i>Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting and Market Interventions</i>. (under review)'
+citation: '<b>Geetha Charan</b> et al. <i>Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting and Market Interventions</i>. under review'
 ---
